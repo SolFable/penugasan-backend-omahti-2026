@@ -1,0 +1,19 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      SECRET_KEY: ${SECRET_KEY:?Isi SECRET_KEY di .env terlebih dahulu}
+      DATABASE_PATH: /app/data/tugas.db
+    volumes:
+      - tugas_data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=5)"]
+      interval: 30s
+      timeout: 6s
+      retries: 3
+
+volumes:
+  tugas_data:

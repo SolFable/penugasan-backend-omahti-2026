@@ -1,0 +1,7 @@
+# Versi yang dipakai saat pengujian proyek.
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.14.4
+PyJWT==2.15.1
+pwdlib[argon2]==0.4.2
+python-dotenv==1.2.4
