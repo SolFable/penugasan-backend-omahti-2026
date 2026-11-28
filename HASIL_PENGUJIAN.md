@@ -59,7 +59,7 @@ Versi dependensi langsung yang diuji tersedia pada `requirements.txt` dan `requi
 ## Pemeriksaan yang belum dilakukan
 
 - Build image Docker serta menjalankan Compose, karena Docker tidak tersedia di lingkungan pengerjaan.
-- Deployment Render dan verifikasi URL publik, karena belum ada tujuan repository/akun hosting yang ditentukan.
+- Deployment Render dan verifikasi URL API publik, karena akun hosting belum ditentukan. Repository source code sudah tersedia di GitHub.
 - Uji beban dan audit keamanan menyeluruh.
 
 Panduan langkah deployment dan pemeriksaannya tersedia di `DEPLOYMENT.md`.

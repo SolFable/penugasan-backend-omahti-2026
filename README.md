@@ -2,6 +2,8 @@
 
 Proyek sederhana untuk penugasan Backend Open Recruitment OmahTI 2026. Pengguna dapat membuat akun, login, lalu menyimpan tugas pribadinya. Setiap pengguna hanya boleh membaca dan mengubah tugas miliknya sendiri.
 
+Repository pengumpulan: [SolFable/penugasan-backend-omahti-2026](https://github.com/SolFable/penugasan-backend-omahti-2026).
+
 Saya memilih **Python + FastAPI + SQLite** supaya alur programnya mudah dipelajari. Proyek ini memakai satu aplikasi, tanpa microservice atau susunan lapisan yang terlalu banyak.
 
 **Baru mengenal API? Mulai dari [PENJELASAN_5W1H.md](PENJELASAN_5W1H.md).** Penjelasan itu membahas apa programnya, siapa penggunanya, kapan dan di mana digunakan, mengapa dibuat, serta bagaimana cara kerjanya.
@@ -20,6 +22,13 @@ Saya memilih **Python + FastAPI + SQLite** supaya alur programnya mudah dipelaja
 ## Menjalankan di komputer sendiri
 
 Gunakan Python 3.11 atau lebih baru. Proyek ini diuji menggunakan Python 3.14.4.
+
+Jika belum memiliki salinan proyek, unduh ZIP melalui tombol **Code → Download ZIP** pada repository, lalu ekstrak. Jika Git sudah terpasang, bisa memakai:
+
+```bash
+git clone https://github.com/SolFable/penugasan-backend-omahti-2026.git
+cd penugasan-backend-omahti-2026
+```
 
 Jalankan terminal dari folder proyek ini:
 
@@ -202,7 +211,7 @@ Ikuti [DEPLOYMENT.md](DEPLOYMENT.md) untuk menjalankan Docker atau memasang apli
 
 **Status:** konfigurasi deployment tersedia, tetapi belum ada layanan publik atau URL hasil deployment yang dibuat dari proyek ini. Instalasi hosting tetap perlu dijalankan di akun pemilik proyek. Docker juga harus dipasang jika ingin memakai Compose.
 
-Untuk pengumpulan, unggah source code dan dokumentasi ke repository GitHub, lalu cantumkan URL layanan publik yang sudah berhasil dijalankan. Periksa agar `.env`, `.venv`, dan `data/` tidak ikut terunggah. PDF tugas boleh disimpan sebagai referensi lokal.
+Source code dan dokumentasi sudah diunggah ke [repository publik GitHub](https://github.com/SolFable/penugasan-backend-omahti-2026). Link repository tersebut dapat dipakai untuk pengumpulan source code. File `.env`, `.venv`, database, dan PDF tugas tidak ikut diunggah. Untuk melengkapi bagian deployment pada penugasan, jalankan layanan pada hosting terlebih dahulu, lalu cantumkan URL layanan yang benar-benar berhasil dijalankan.
 
 ## Referensi belajar
 

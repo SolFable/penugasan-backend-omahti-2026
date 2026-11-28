@@ -2,7 +2,7 @@
 
 Deployment berarti memasang program agar dapat berjalan sebagai layanan. Ada dua pilihan di bawah: Docker di komputer/server sendiri, atau layanan hosting Render. Pilih satu sesuai kebutuhan.
 
-**Status proyek:** konfigurasi sudah dibuat. Belum ada repository GitHub yang diunggah atau layanan Render publik yang dibuat oleh proyek ini. URL publik dan hasil pengujian hosting baru bisa dicatat setelah deployment benar-benar dijalankan.
+**Status proyek:** source code sudah diunggah ke [repository publik GitHub](https://github.com/SolFable/penugasan-backend-omahti-2026), dan konfigurasi deployment sudah dibuat. Belum ada layanan Render publik yang dibuat dari proyek ini. URL API publik dan hasil pengujian hosting baru bisa dicatat setelah deployment benar-benar dijalankan.
 
 ## Pilihan A: Docker Compose
 
@@ -37,7 +37,7 @@ Docker belum tersedia pada lingkungan pengerjaan ini, sehingga build image dan C
 
 SQLite menyimpan data sebagai file. Render secara bawaan memiliki filesystem sementara, sehingga penyimpanan permanen diperlukan supaya database tidak hilang saat layanan di-redeploy atau di-restart. Persistent disk tersedia pada layanan berbayar; `render.yaml` memakai paket `starter` dan disk 1 GB. Periksa biaya di akun Render sebelum membuat layanan.
 
-1. Buat repository di akun GitHub sendiri dan unggah source code. Jangan unggah `.env`, `.venv/`, atau `data/`. File `.gitignore` sudah mengabaikannya jika memakai Git.
+1. Gunakan repository [SolFable/penugasan-backend-omahti-2026](https://github.com/SolFable/penugasan-backend-omahti-2026) yang sudah berisi source code. Jangan unggah `.env`, `.venv/`, atau `data/` pada perubahan berikutnya. File `.gitignore` sudah mengabaikannya jika memakai Git.
 2. Buka dashboard Render dan pilih **New → Blueprint**.
 3. Hubungkan repository tersebut. Render akan membaca `render.yaml`.
 4. Tinjau paket layanan dan disk yang ditawarkan, lalu lanjutkan jika sesuai. Konfigurasi akan membuat `SECRET_KEY` acak dan mengatur `DATABASE_PATH=/var/data/tugas.db`.
